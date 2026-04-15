@@ -2,3 +2,4 @@ login form
 email field
 password field
 remember me
+validation message
